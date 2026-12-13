@@ -11,6 +11,8 @@
     ],
   },
   "files": [
+    { "path": "HeadlineCase.swift", "target-membership": [ "Pinpoint/compile-sources" ] },
+    { "path": "cases.json", "target-membership": [ "Pinpoint/resources" ] },
     { "kind": "folder", "path": "Pinpoint", "target-membership": [ "Pinpoint" ] },
     {
       "kind": "group",
