@@ -1,0 +1,60 @@
+[
+  {
+    "id": "carina-roman",
+    "headline": "Roman Telescope Wide View of Carina",
+    "imageName": "carina_roman",
+    "headlineClaim": "Big launch and first-look headlines spotlighted sweeping cosmic views—often without explaining how infrared light gets turned into color.",
+    "afterHeadlineUpdate": "Infrared observations cut through thick dust to reveal millions of stars and star-forming regions, while scientists map wavelength filters onto visible colors so human eyes can read the structure.",
+    "hotspots": [
+      {
+        "id": "c1",
+        "label": "Dust & Gas Ridge",
+        "x": 0.35,
+        "y": 0.45,
+        "explanation": "Dense clouds of gas and dust look dramatic on screen, but infrared wavelengths let astronomers see past outer haze into where new stars form."
+      },
+      {
+        "id": "c2",
+        "label": "Mapped Color Contrast",
+        "x": 0.70,
+        "y": 0.38,
+        "explanation": "Telescopes detect light beyond what human eyes see naturally, so researchers assign red, green, and blue tones to highlight different physical features."
+      }
+    ],
+    "followUps": [
+      {
+        "id": "cq1",
+        "question": "Why don't space photos look 'real' right out of the camera?",
+        "answer": "Many telescope detectors measure infrared or other wavelengths rather than human color vision, so teams assign visible colors to show temperatures, gas, or dust."
+      },
+      {
+        "id": "cq2",
+        "question": "What happens after the initial release news fades?",
+        "answer": "Researchers spend months measuring star counts, dust structures, and survey patterns—work that rarely trends on social media like a first-look release."
+      }
+    ]
+  },
+  {
+    "id": "little-red-dots",
+    "headline": "JWST's 'Little Red Dots' Mystery",
+    "imageName": "little_red_dots",
+    "headlineClaim": "Early headlines framed tiny, bright red points in the distant universe as instant mysteries that broke old expectations.",
+    "afterHeadlineUpdate": "Follow-up research has explored dense gas around fast-growing black holes and compact star clusters, while astronomers still ask why these objects seem to fade or look different later in cosmic history.",
+    "hotspots": [
+      {
+        "id": "l1",
+        "label": "Compact Red Source",
+        "x": 0.50,
+        "y": 0.50,
+        "explanation": "Tiny, bright red spots in deep images can look simple at a glance, yet their light mixes distant expansion, dust, and energetic sources."
+      }
+    ],
+    "followUps": [
+      {
+        "id": "lq1",
+        "question": "Why wasn't there an instant one-line answer?",
+        "answer": "Different physical setups—like gas-shrouded black holes or dense clusters—can produce similar light signatures until more data narrows them down."
+      }
+    ]
+  }
+]
