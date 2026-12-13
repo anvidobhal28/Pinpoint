@@ -3,57 +3,94 @@
     "id": "carina-roman",
     "headline": "Roman Telescope Wide View of Carina",
     "imageName": "carina_roman",
-    "headlineClaim": "Big launch and first-look headlines spotlighted sweeping cosmic views—often without explaining how infrared light gets turned into color.",
-    "afterHeadlineUpdate": "Infrared observations cut through thick dust to reveal millions of stars and star-forming regions, while scientists map wavelength filters onto visible colors so human eyes can read the structure.",
+    "headlineClaim": "First-look space headlines spotlighted giant wide-field views—often without explaining how infrared light gets turned into visible color.",
+    "afterHeadlineUpdate": "Roman's wide infrared view helps astronomers map huge star-forming regions and dust cavities like Gum 31, while follow-up analysis turns multi-filter light into measurable star and gas data long after the launch buzz fades.",
     "hotspots": [
       {
         "id": "c1",
-        "label": "Dust & Gas Ridge",
-        "x": 0.35,
-        "y": 0.45,
-        "explanation": "Dense clouds of gas and dust look dramatic on screen, but infrared wavelengths let astronomers see past outer haze into where new stars form."
+        "label": "Gum 31 Blue Cavity",
+        "x": 0.48,
+        "y": 0.52,
+        "explanation": "This central bubble-like region is sculpted by energetic radiation and winds from hot, massive stars clearing out surrounding gas."
       },
       {
         "id": "c2",
-        "label": "Mapped Color Contrast",
-        "x": 0.70,
-        "y": 0.38,
-        "explanation": "Telescopes detect light beyond what human eyes see naturally, so researchers assign red, green, and blue tones to highlight different physical features."
+        "label": "Warm Dust & Gas Rim",
+        "x": 0.75,
+        "y": 0.56,
+        "explanation": "Dense ridges of gas and dust glow along the edges of the cavity, where material is compressed and infrared light reveals hidden structure."
       }
     ],
     "followUps": [
       {
         "id": "cq1",
         "question": "Why don't space photos look 'real' right out of the camera?",
-        "answer": "Many telescope detectors measure infrared or other wavelengths rather than human color vision, so teams assign visible colors to show temperatures, gas, or dust."
+        "answer": "Detectors often capture infrared light beyond human vision, so scientists assign visible colors to show temperature, gas, and dust patterns."
       },
       {
         "id": "cq2",
         "question": "What happens after the initial release news fades?",
-        "answer": "Researchers spend months measuring star counts, dust structures, and survey patterns—work that rarely trends on social media like a first-look release."
+        "answer": "Researchers spend months cataloging stars, measuring dust structures, and comparing observations—quiet work that rarely trends like a first-look release."
       }
     ]
   },
   {
-    "id": "little-red-dots",
-    "headline": "JWST's 'Little Red Dots' Mystery",
-    "imageName": "little_red_dots",
-    "headlineClaim": "Early headlines framed tiny, bright red points in the distant universe as instant mysteries that broke old expectations.",
-    "afterHeadlineUpdate": "Follow-up research has explored dense gas around fast-growing black holes and compact star clusters, while astronomers still ask why these objects seem to fade or look different later in cosmic history.",
+    "id": "orion-nebula",
+    "headline": "Orion Star Nursery & Substellar Worlds",
+    "imageName": "orion-nebula",
+    "headlineClaim": "Dramatic nebula images and 'rogue world / substellar' headlines grab attention fast, leaving out how messy star-forming nurseries really are.",
+    "afterHeadlineUpdate": "Follow-up observations in regions like Orion have to separate true free-floating substellar objects or companions from dusty clumps, gas, and alignment effects—slow verification that rarely gets a second front-page wave.",
     "hotspots": [
       {
-        "id": "l1",
-        "label": "Compact Red Source",
+        "id": "o1",
+        "label": "Bright Spiky Star & Glow",
         "x": 0.50,
-        "y": 0.50,
-        "explanation": "Tiny, bright red spots in deep images can look simple at a glance, yet their light mixes distant expansion, dust, and energetic sources."
+        "y": 0.62,
+        "explanation": "The sharp rays come from light bending inside the telescope optics around a bright source, while nearby gas glows from energetic radiation."
+      },
+      {
+        "id": "o2",
+        "label": "Sweeping Dust & Gas Wave",
+        "x": 0.55,
+        "y": 0.38,
+        "explanation": "Layered clouds and dust ridges create rich texture, which can make distinguishing real objects from dense pockets of material tricky."
       }
     ],
     "followUps": [
       {
-        "id": "lq1",
-        "question": "Why wasn't there an instant one-line answer?",
-        "answer": "Different physical setups—like gas-shrouded black holes or dense clusters—can produce similar light signatures until more data narrows them down."
+        "id": "oq1",
+        "question": "Why do follow-up findings take so long after a big claim?",
+        "answer": "Confirming faint objects or weird signals takes repeat observations and careful modeling to rule out dust or instrument effects."
+      }
+    ]
+  },
+  {
+    "id": "saturn-aurora",
+    "headline": "Saturn's Glowing Aurora & Changing Spin Mystery",
+    "imageName": "saturn-aurora",
+    "headlineClaim": "Headlines love dramatic rings and shifting-spin or storm stories, then move on before explaining how Saturn's upper atmosphere actually behaves.",
+    "afterHeadlineUpdate": "Follow-up studies of Saturn's upper atmosphere and auroras—including infrared observations—track how energy from the magnetosphere and winds shape glowing ovals and puzzle scientists about rotation and upper-air heating.",
+    "hotspots": [
+      {
+        "id": "s1",
+        "label": "North Polar Aurora Oval",
+        "x": 0.52,
+        "y": 0.30,
+        "explanation": "Charged particles channeled along Saturn's magnetic field collide with upper-atmosphere gas near the pole, creating a glowing auroral ring."
+      },
+      {
+        "id": "s2",
+        "label": "Ring System & Cloud Bands",
+        "x": 0.72,
+        "y": 0.55,
+        "explanation": "Saturn's icy rings and banded atmosphere frame the planet, while interactions between the atmosphere, rings, and magnetic field keep researchers digging deeper."
+      }
+    ],
+    "followUps": [
+      {
+        "id": "sq1",
+        "question": "Why is Saturn's spin and upper atmosphere still tricky?",
+        "answer": "Because Saturn has no solid surface to anchor an easy rotation clock, scientists rely on magnetic fields, gravity, and atmospheric clues that take years to piece together."
       }
     ]
   }
