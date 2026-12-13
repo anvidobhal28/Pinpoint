@@ -25,4 +25,19 @@ enum SpaceTheme {
         }
         return .system(size: size, weight: weight, design: .rounded)
     }
+    
+    static func applySegmentedPickerFont(size: CGFloat = 14) {
+        let fontName = customFontName ?? ""
+        let uiFont: UIFont
+        if !fontName.isEmpty, let custom = UIFont(name: fontName, size: size) {
+            uiFont = custom
+        } else {
+            let base = UIFont.systemFont(ofSize: size, weight: .semibold)
+            let roundedDesc = base.fontDescriptor.withDesign(.rounded) ?? base.fontDescriptor
+            uiFont = UIFont(descriptor: roundedDesc, size: size)
+        }
+        let attrs: [NSAttributedString.Key: Any] = [.font: uiFont]
+        UISegmentedControl.appearance().setTitleTextAttributes(attrs, for: .normal)
+        UISegmentedControl.appearance().setTitleTextAttributes(attrs, for: .selected)
+    }
 }
