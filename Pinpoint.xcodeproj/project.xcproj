@@ -11,10 +11,21 @@
     ],
   },
   "files": [
-    { "path": "HeadlineCase.swift", "target-membership": [ "Pinpoint/compile-sources" ] },
-    { "path": "cases.json", "target-membership": [ "Pinpoint/resources" ] },
-    { "kind": "folder", "path": "Pinpoint", "target-membership": [ "Pinpoint" ] },
     {
+      "kind": "folder",
+      "path": "Pinpoint",
+      "target-membership": [
+        "Pinpoint",
+      ],
+      "membership-exceptions": [
+        {
+          "target": "Pinpoint",
+          "exclusions": [
+            "Info.plist",
+          ],
+        },
+      ],
+    }, {
       "kind": "group",
       "name": "Products",
       "children": [
@@ -34,12 +45,15 @@
         "resources",
       ],
       "build-settings": {
+        "ASSETCATALOG_COMPILER_APPICON_NAME": "AppIcon",
+        "ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS": "YES",
         "CODE_SIGN_STYLE": "Automatic",
         "CURRENT_PROJECT_VERSION": "1",
         "ENABLE_APP_SANDBOX": "YES",
         "ENABLE_PREVIEWS": "YES",
         "ENABLE_USER_SELECTED_FILES": "readonly",
         "GENERATE_INFOPLIST_FILE": "YES",
+        "INFOPLIST_FILE": "Pinpoint/Info.plist",
         "INFOPLIST_KEY_CFBundleDisplayName": "Pinpoint",
         "INFOPLIST_KEY_LSApplicationCategoryType": "public.app-category.education",
         "INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]": "YES",

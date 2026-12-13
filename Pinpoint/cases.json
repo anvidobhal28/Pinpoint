@@ -1,0 +1,242 @@
+[
+  {
+    "id": "carina-roman-2",
+    "headline": "Roman's View of the Carina Nebula",
+    "imageName": "carina_roman",
+    "headlineClaim": "Source: NASA Science (Carina Nebula Complex, Dec 2026). Why it confuses beginners: 'Massive nebula mosaic!' sounds like a sudden explosion, when really it's a huge star-forming region with a bubble (Gum 31) carved out by young stars.",
+    "afterHeadlineUpdate": "What happens after the news cycle: Roman's wide infrared view and repeat/multi-filter observations let astronomers study stars across different stages and environments—quiet catalog and analysis work that happens long after launch headlines fade.",
+    "hotspots": [
+      {
+        "id": "c1",
+        "label": "Gum 31 Bubble",
+        "x": 0.49,
+        "y": 0.52,
+        "explanation": "Young stars in cluster NGC 3324 blasted high-energy radiation in their infancy, carving out this open-looking bubble in the gas."
+      },
+      {
+        "id": "c2",
+        "label": "Gas & Dust Edges",
+        "x": 0.74,
+        "y": 0.55,
+        "explanation": "Dense clouds of gas and dust line the surrounding region where new stars form and light gets sculpted."
+      }
+    ],
+    "followUps": [
+      {
+        "id": "cq1",
+        "question": "Why does 'carved out by radiation' sound weird if light isn't a physical shovel?",
+        "answer": "Energetic light and winds from hot young stars push and heat surrounding gas over huge stretches of time, gradually clearing pockets in the cloud."
+      }
+    ]
+  },
+  {
+    "id": "saturn-aurora-2",
+    "headline": "Saturn's Northern Auroras",
+    "imageName": "saturn-aurora",
+    "headlineClaim": "Source: ESA/Hubble (heic1815a, Aug 2018). Why it confuses beginners: People picture auroras only on Earth, or think a 'lightshow' at Saturn means something flashing like a camera.",
+    "afterHeadlineUpdate": "What happens after the news cycle: Studying how Saturn's northern auroras shift over time—shaped by solar wind and Saturn's rapid rotation—helps scientists track upper-atmosphere and magnetic activity beyond a single picture.",
+    "hotspots": [
+      {
+        "id": "s1",
+        "label": "Northern Aurora Glow",
+        "x": 0.52,
+        "y": 0.30,
+        "explanation": "Energetic particles interact with Saturn's upper atmosphere near the north pole, creating a glowing auroral ring."
+      },
+      {
+        "id": "s2",
+        "label": "Rings & Cloud Bands",
+        "x": 0.72,
+        "y": 0.55,
+        "explanation": "Saturn's icy rings and striped atmosphere frame the planet while solar wind and rotation keep the system dynamic."
+      }
+    ],
+    "followUps": [
+      {
+        "id": "sq1",
+        "question": "Why do Saturn's auroras change over time?",
+        "answer": "They respond to shifting solar wind conditions and Saturn's fast rotation, so one snapshot is just one frame of an ongoing process."
+      }
+    ]
+  },
+  {
+    "id": "orion-nebula-2",
+    "headline": "Inside the Orion Nebula",
+    "imageName": "orion-nebula",
+    "headlineClaim": "Source: Smithsonian / JWST Orion Coverage (Sept 2022). Why it confuses beginners: Nebula photos look like painted oil clouds, making it hard to tell what's glowing gas, dust, or a star.",
+    "afterHeadlineUpdate": "What happens after the news cycle: Detailed observations of Orion's gas, dust, and young stars help researchers trace how stellar systems begin—slow, careful work that doesn't make daily headlines.",
+    "hotspots": [
+      {
+        "id": "o1",
+        "label": "Bright Star & Spikes",
+        "x": 0.50,
+        "y": 0.62,
+        "explanation": "Bright starlight creates sharp diffraction spikes inside the telescope optics—a normal feature of how light bends around support struts."
+      },
+      {
+        "id": "o2",
+        "label": "Sculpted Gas & Dust",
+        "x": 0.55,
+        "y": 0.39,
+        "explanation": "Swirling clouds of gas and dust in the Orion region are where new stars and planetary systems are taking shape."
+      }
+    ],
+    "followUps": [
+      {
+        "id": "oq1",
+        "question": "What's the easiest way to read a nebula picture as a beginner?",
+        "answer": "Think of it as a neighborhood of gas, dust, and young stars—bright points are stars or concentrated light, and sweeping shapes are clouds of material."
+      }
+    ]
+  },
+  {
+    "id": "lil-red-dots",
+    "headline": "A Glimpse of the Distant Past",
+    "imageName": "lil-red-dots",
+    "headlineClaim": "Source: ESA/Webb (potm2505a, May 2025). Why it confuses beginners: 'Distant past' and 'red dots' sound mysterious, yet looking far away in space means seeing light that traveled for billions of years.",
+    "afterHeadlineUpdate": "What happens after the news cycle: Deep infrared observations and follow-up studies examine faint, distant objects and lensed fields to piece together what early cosmic structures looked like.",
+    "hotspots": [
+      {
+        "id": "r1",
+        "label": "Dense Galaxy Cluster Center",
+        "x": 0.50,
+        "y": 0.52,
+        "explanation": "A massive cluster of galaxies sits in the foreground, its gravity bending light from objects much farther away."
+      },
+      {
+        "id": "r2",
+        "label": "Curved Lensed Galaxies",
+        "x": 0.35,
+        "y": 0.67,
+        "explanation": "Gravity stretches and magnifies background light into curved arcs—helping telescopes spot faint distant sources."
+      }
+    ],
+    "followUps": [
+      {
+        "id": "rq1",
+        "question": "How is a telescope looking into the 'past'?",
+        "answer": "Light takes time to travel through space, so light from very distant objects left them long ago and is only reaching us now."
+      }
+    ]
+  },
+  {
+    "id": "black-hole-ripples",
+    "headline": "Warped Light & Gravitational Lensing",
+    "imageName": "black-hole-ripples",
+    "headlineClaim": "Source: NASA Science (Hubble's Gravitational Lens Gallery, July 2024). Why it confuses beginners: Curved streaks and loops look like weird space 'ripples' or explosions rather than bent light from distant galaxies.",
+    "afterHeadlineUpdate": "What happens after the news cycle: Mapping gravitational lenses helps astronomers study how mass is distributed in galaxy clusters and peek at faint distant galaxies that would otherwise be too dim to see.",
+    "hotspots": [
+      {
+        "id": "b1",
+        "label": "Cluster Gravity Well",
+        "x": 0.52,
+        "y": 0.45,
+        "explanation": "Huge amounts of mass in the cluster warp space-time around it, acting like a natural lens."
+      },
+      {
+        "id": "b2",
+        "label": "Stretched Background Arcs",
+        "x": 0.42,
+        "y": 0.64,
+        "explanation": "Those curved lines are light from distant galaxies bent around the foreground cluster—sometimes appearing as stretched arcs or multiple images."
+      }
+    ],
+    "followUps": [
+      {
+        "id": "bq1",
+        "question": "Are those curved arcs separate objects or bent light?",
+        "answer": "They're often background galaxies whose light got bent and stretched as it passed near a massive foreground cluster."
+      }
+    ]
+  },
+  {
+    "id": "europa-ocean-moon",
+    "headline": "Europa's Cracked Icy Surface",
+    "imageName": "europa",
+    "headlineClaim": "Source: NASA Science (Europa's Stunning Surface, July 2017). Why it confuses beginners: Reddish streaks across ice can look like rust or lava, and 'ocean moon' sounds like liquid water is sloshing right on top.",
+    "afterHeadlineUpdate": "What happens after the news cycle: Studying Europa's fractured crust and ocean potential guides ongoing planetary science and mission planning—long after the first surface pictures came out.",
+    "hotspots": [
+      {
+        "id": "u1",
+        "label": "Crisscrossing Cracks & Ridges",
+        "x": 0.65,
+        "y": 0.42,
+        "explanation": "Tidal pulling from Jupiter flexes Europa's icy shell, cracking the surface and leaving patterned ridges and bands."
+      },
+      {
+        "id": "u2",
+        "label": "Icy Shell Over a Hidden Ocean",
+        "x": 0.35,
+        "y": 0.52,
+        "explanation": "A thick layer of water ice covers Europa's exterior, with a vast saltwater ocean believed to sit beneath it."
+      }
+    ],
+    "followUps": [
+      {
+        "id": "uq1",
+        "question": "Why is Europa a big deal if it's covered in ice?",
+        "answer": "Beneath that icy shell lies a global ocean, making Europa one of the top places in our solar system to study ocean worlds."
+      }
+    ]
+  },
+  {
+    "id": "lighthouse-pulsar-chandra",
+    "headline": "Lighthouse Pulsar & X-Ray Wake",
+    "imageName": "Chandra-pulsar",
+    "headlineClaim": "Source: NASA (Chandra & IXPE Study Pulsar in Lighthouse Nebula, July 2026). Why it confuses beginners: 'Lighthouse' sounds like a space beacon blinking in plain sight, and bright purple/blue X-ray plumes look like paint splashes rather than invisible high-energy light mapped into color.",
+    "afterHeadlineUpdate": "What happens after the news cycle: Combining Chandra and IXPE X-ray polarization measurements helps astronomers test how fast-spinning pulsars accelerate particles and align magnetic fields—ongoing analysis of particle jets and wakes long after the initial release.",
+    "hotspots": [
+      {
+        "id": "p1",
+        "label": "Pulsar & X-Ray Filament",
+        "x": 0.69,
+        "y": 0.72,
+        "explanation": "PSR J1101−6101 is a fast-spinning neutron star (pulsar) driving a bright X-ray trail and long filament (purple Chandra + blue IXPE X-ray data)."
+      },
+      {
+        "id": "p2",
+        "label": "Diffuse Nebula Glow",
+        "x": 0.24,
+        "y": 0.42,
+        "explanation": "A broad region of gas and energetic particles glowing in X-rays—translated into visible purple/blue so your eyes can see what X-ray telescopes detect."
+      }
+    ],
+    "followUps": [
+      {
+        "id": "pq1",
+        "question": "Why does a 'lighthouse' pulsar look like a cosmic streak?",
+        "answer": "Like a lighthouse beam sweeping through fog, a spinning neutron star shoots energetic particles and radiation—and X-ray/polarization data reveals how those particles trace magnetic fields."
+      }
+    ]
+  },
+  {
+    "id": "solar-storms-flares",
+    "headline": "Solar Storms, Flares & Space Weather",
+    "imageName": "cosmic-expansion-supernova",
+    "headlineClaim": "Source: NASA Science (Solar Storms and Flares, June 2025). Why it confuses beginners: 'Solar storm' or 'flare' headlines can sound like Earth is in direct physical danger, when Earth's magnetic field and atmosphere protect us on the ground.",
+    "afterHeadlineUpdate": "What happens after the news cycle: Space weather teams track flares, radiation storms, and coronal mass ejections to understand how solar eruptions affect satellites, radio, and high-latitude flights—steady monitoring behind the headlines.",
+    "hotspots": [
+      {
+        "id": "f1",
+        "label": "Earlier Observation Frame",
+        "x": 0.25,
+        "y": 0.56,
+        "explanation": "Comparing views across time helps spot sudden brightenings or changes that signal energetic activity."
+      },
+      {
+        "id": "f2",
+        "label": "Comparison Frame",
+        "x": 0.74,
+        "y": 0.56,
+        "explanation": "Side-by-side frames show how brightness or features shift—the same kind of change-tracking used to spot flares and transients."
+      }
+    ],
+    "followUps": [
+      {
+        "id": "fq1",
+        "question": "Do solar flares hurt people walking around on Earth?",
+        "answer": "No—Earth's magnetic field and atmosphere shield people on the ground, though strong space weather can still impact satellites, radio signals, and polar flights."
+      }
+    ]
+  }
+]

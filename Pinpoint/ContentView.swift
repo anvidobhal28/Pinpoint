@@ -1,62 +1,113 @@
 import SwiftUI
 
-import SwiftUI
-
 struct ContentView: View {
     let cases = CaseLoader.load()
-    let columns = [GridItem(.flexible(), spacing: 14), GridItem(.flexible(), spacing: 14)]
-
-    private let bgDeep = Color(red: 0.07, green: 0.05, blue: 0.14)
-    private let cardSoft = Color(red: 0.13, green: 0.10, blue: 0.23)
-    private let roseAccent = Color(red: 1.0, green: 0.56, blue: 0.67)
+    private let columns = [GridItem(.flexible(), spacing: 14), GridItem(.flexible(), spacing: 14)]
 
     var body: some View {
         NavigationStack {
             ScrollView {
-                VStack(alignment: .leading, spacing: 16) {
+                VStack(alignment: .leading, spacing: 18) {
                     VStack(alignment: .leading, spacing: 6) {
-                        Text("Space, explained")
-                            .font(.system(.largeTitle, design: .rounded, weight: .bold))
-                            .foregroundStyle(.white)
+                        Text("AFTER THE HEADLINES")
+                            .font(SpaceTheme.font(size: 11, weight: .bold, relativeTo: .caption))
+                            .tracking(1.4)
+                            .foregroundStyle(SpaceTheme.roseSoft)
 
-                        Text("Tap a picture to see the big headline, why it sounded wild, and the quieter science that came next.")
-                            .font(.system(.subheadline, design: .rounded))
-                            .foregroundStyle(.white.opacity(0.78))
-                            .lineSpacing(3)
+                        Text("Space, Simplified")
+                            .font(SpaceTheme.font(size: 30, weight: .bold, relativeTo: .largeTitle))
+                            .foregroundStyle(SpaceTheme.creamText)
+
+                        Text("Start with the big headline, spot the hype trap, and read the quiet follow-up in one place.")
+                            .font(SpaceTheme.font(size: 15, weight: .regular, relativeTo: .subheadline))
+                            .foregroundStyle(SpaceTheme.creamText.opacity(0.75))
+                            .lineSpacing(4)
                     }
 
+                    // 1. Top full-width featured card
+                    if let first = cases.first {
+                        fullWidthCard(for: first, badge: "FEATURED DISSECTION")
+                    }
+
+                    // 2. Middle 2-column grid (excludes first and wide last card)
+                    let middleCases = cases.count > 2 ? Array(cases.dropFirst().dropLast()) : Array(cases.dropFirst())
                     LazyVGrid(columns: columns, spacing: 14) {
-                        ForEach(cases) { item in
+                        ForEach(middleCases) { item in
                             NavigationLink(destination: DetailView(spaceCase: item)) {
                                 VStack(alignment: .leading, spacing: 8) {
                                     Image(item.imageName)
                                         .resizable()
                                         .scaledToFill()
-                                        .frame(height: 125)
+                                        .frame(minWidth: 0, maxWidth: .infinity)
+                                        .frame(height: 118)
                                         .clipped()
                                         .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
 
                                     Text(item.headline)
-                                        .font(.system(.footnote, design: .rounded, weight: .bold))
-                                        .foregroundStyle(.white)
+                                        .font(SpaceTheme.font(size: 14, weight: .bold, relativeTo: .subheadline))
+                                        .foregroundStyle(SpaceTheme.creamText)
                                         .lineLimit(2)
                                         .multilineTextAlignment(.leading)
 
                                     Text("Tap to unpack →")
-                                        .font(.system(.caption2, design: .rounded, weight: .semibold))
-                                        .foregroundStyle(roseAccent)
+                                        .font(SpaceTheme.font(size: 12, weight: .semibold, relativeTo: .caption))
+                                        .foregroundStyle(SpaceTheme.mintSoft)
                                 }
-                                .padding(10)
+                                .padding(12)
                                 .frame(maxWidth: .infinity, alignment: .leading)
-                                .background(cardSoft)
+                                .background(SpaceTheme.surfaceCard)
                                 .clipShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+                                .overlay(
+                                    RoundedRectangle(cornerRadius: 18, style: .continuous)
+                                        .stroke(Color.white.opacity(0.08), lineWidth: 1)
+                                )
                             }
                         }
+                    }
+
+                    // 3. Bottom full-width card for wide side-by-side Solar Flares image
+                    if cases.count > 2, let last = cases.last {
+                        fullWidthCard(for: last, badge: "WIDE COMPARISON")
                     }
                 }
                 .padding()
             }
-            .background(bgDeep.ignoresSafeArea())
+            .background(SpaceTheme.inkBackground.ignoresSafeArea())
+        }
+    }
+
+    @ViewBuilder
+    private func fullWidthCard(for item: HeadlineCase, badge: String) -> some View {
+        NavigationLink(destination: DetailView(spaceCase: item)) {
+            VStack(alignment: .leading, spacing: 10) {
+                Image(item.imageName)
+                    .resizable()
+                    .scaledToFit()
+                    .frame(maxWidth: .infinity)
+                    .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+
+                Text(badge)
+                    .font(SpaceTheme.font(size: 10, weight: .bold, relativeTo: .caption2))
+                    .tracking(1.1)
+                    .foregroundStyle(SpaceTheme.mintSoft)
+
+                Text(item.headline)
+                    .font(SpaceTheme.font(size: 18, weight: .bold, relativeTo: .headline))
+                    .foregroundStyle(SpaceTheme.creamText)
+                    .multilineTextAlignment(.leading)
+
+                Text("Tap to inspect pins & follow-up →")
+                    .font(SpaceTheme.font(size: 13, weight: .semibold, relativeTo: .footnote))
+                    .foregroundStyle(SpaceTheme.roseSoft)
+            }
+            .padding(14)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(SpaceTheme.surfaceCard)
+            .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
+            .overlay(
+                RoundedRectangle(cornerRadius: 22, style: .continuous)
+                    .stroke(Color.white.opacity(0.08), lineWidth: 1)
+            )
         }
     }
 }
